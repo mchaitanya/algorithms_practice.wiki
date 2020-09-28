@@ -9,8 +9,7 @@
     * new Array(arrayLength) - can be useful if we know how big the array will be, better than starting empty and pushing
     * use as a stack with push() & pop()
     * use as a queue with push() & shift()
-* [Map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map)  
-API reference: 
+* [Map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map), API reference: 
     * Map()
     * Map.prototype.size
     * Map.prototype.has(key)
@@ -23,6 +22,9 @@ API reference:
     * Set.prototype.has(value)
     * Set.prototype.add(value)
     * Set.prototype.delete(value)
+* Heap - not available in the language, see discussion here for ideas:
+    * [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/discuss/?currentPage=1&orderBy=most_posts&query=&tag=javascript)
+    * [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/discuss/?currentPage=1&orderBy=most_posts&query=&tag=javascript)
 
 ## Helpful syntax
 * Use default values for function arguments
