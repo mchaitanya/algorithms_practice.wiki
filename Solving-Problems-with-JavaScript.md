@@ -11,6 +11,7 @@
     * use as a queue with push() & shift()
 * [Map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map), API reference: 
     * Map()
+    * can initialize a map with Map([['key1', 'value1'], ['key2', 'value2']])
     * Map.prototype.size
     * Map.prototype.has(key)
     * Map.prototype.get(key)
