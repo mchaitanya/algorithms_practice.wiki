@@ -9,6 +9,7 @@
     * `new Array(arrayLength)` - can be useful if we know how big the array will be, better than starting empty and pushing
     * use as a stack with push() & pop()
     * use as a queue with push() & shift()
+    * [sort](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) an array in place with `arr.sort([compareFn])`
 * [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
     * `String.prototype.charCodeAt(index)` // maps a character to its UTF-16 code
     * `String.fromCharCode(number)` // converts UTF-16 code back to character, also note this is a 'class method'
@@ -20,6 +21,7 @@
     * `Map.prototype.get(key)`
     * `Map.prototype.set(key, value)`
     * `Map.prototype.delete(key)`
+    * iterate over a map with `Map.prototype.keys()`, `Map.prototype.values()`, `Map.prototype.entries()`
 * [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
     * `Set()`
     * can initialize a set with `Set(array)`;
