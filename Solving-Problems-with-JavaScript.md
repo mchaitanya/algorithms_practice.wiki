@@ -27,9 +27,7 @@
     * `Set.prototype.has(value)`
     * `Set.prototype.add(value)`
     * `Set.prototype.delete(value)`
-* Heap - not available in the language, see discussion here for ideas:
-    * [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/discuss/?currentPage=1&orderBy=most_posts&query=&tag=javascript)
-    * [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/discuss/?currentPage=1&orderBy=most_posts&query=&tag=javascript)
+* Heap - not available in the language, check [implementation](https://github.com/mchaitanya/algorithms_practice/blob/master/lib/heap.mjs) in the lib folder
 
 ## Helpful syntax
 * Use default values for function arguments
