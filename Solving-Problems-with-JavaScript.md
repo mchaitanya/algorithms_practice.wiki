@@ -9,7 +9,8 @@
     * `new Array(arrayLength)` - can be useful if we know how big the array will be, better than starting empty and pushing
     * use as a stack with push() & pop()
     * use as a queue with push() & shift()
-    * [sort](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) an array in place with `arr.sort([compareFn])`
+    * [sort](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) an array in place with `arr.sort([compareFn])` - calling `arr.sort()` on an array of numbers may produce the right result  
+    > The default sort order is ascending, built upon converting the elements into strings, then comparing their sequences of UTF-16 code units values.  
 * [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
     * `String.prototype.charCodeAt(index)` // maps a character to its UTF-16 code
     * `String.fromCharCode(number)` // converts UTF-16 code back to character, also note this is a 'class method'
