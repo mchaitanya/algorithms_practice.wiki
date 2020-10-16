@@ -14,6 +14,7 @@
 * [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
     * `String.prototype.charCodeAt(index)` // maps a character to its UTF-16 code
     * `String.fromCharCode(number)` // converts UTF-16 code back to character, also note this is a 'class method'
+    * `String.prototype.localeCompare(compareString)` - useful when sorting an array of strings
 * [Map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map), API reference: 
     * `Map()`
     * can initialize a map with `Map([['key1', 'value1'], ['key2', 'value2']])`
