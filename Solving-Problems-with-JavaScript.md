@@ -35,6 +35,11 @@
 
 ## Helpful syntax
 * There's an [exponentiation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Exponentiation) operator - a**b; don't calculate powers with loops
+* Swap values with [destructuring assignment](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) - one liner that doesn't require a temp variable
+```
+let arr = [1, 2, 3, 4];
+[arr[0], arr[1]] = [arr[1], arr[0]]; // swap 0th & 1st elements
+```
 * Use default values for function arguments
 * Write a quick IIFE to do any recursive processing, example:
 ```
