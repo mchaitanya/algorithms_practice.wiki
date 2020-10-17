@@ -34,6 +34,7 @@
 * Heap - not available in the language, check [implementation](https://github.com/mchaitanya/algorithms_practice/blob/master/lib/heap.mjs) in the lib folder
 
 ## Helpful syntax
+* There's an [exponentiation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Exponentiation) operator - a**b; don't calculate powers with loops
 * Use default values for function arguments
 * Write a quick IIFE to do any recursive processing, example:
 ```
