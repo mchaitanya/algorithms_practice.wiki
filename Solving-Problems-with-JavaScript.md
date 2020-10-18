@@ -8,9 +8,10 @@
 * [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
     * use as a stack with push() & pop()
     * use as a queue with push() & shift()
-    * `Array(arrayLength)` - can be useful if we know how big the array will be, better than starting empty and pushing
+    * [`Array(arrayLength)`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/Array) - can be useful if we know how big the array will be, better than starting empty and pushing  
+    > this implies an array of arrayLength empty slots, not slots with actual undefined values [calling say `map` on the result of `Array(arrayLength)` doesn't do anything, fill it first with 0]
     * Be careful with [`Array.prototype.fill`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill) - if you give it an object, each slot in the array will reference that object
-    * [sort](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) an array in place with `arr.sort([compareFn])` - calling `arr.sort()` on an array of numbers may produce the right result  
+    * [sort](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) an array in place with `arr.sort([compareFn])` - calling `arr.sort()` on an array of numbers may not produce the right result  
     > The default sort order is ascending, built upon converting the elements into strings, then comparing their sequences of UTF-16 code units values.  
 * [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
     * `String.prototype.charCodeAt(index)` // maps a character to its UTF-16 code
