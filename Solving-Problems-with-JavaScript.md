@@ -6,9 +6,10 @@
 * [Math](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math)
     * Math.min / Math.max
 * [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
-    * `new Array(arrayLength)` - can be useful if we know how big the array will be, better than starting empty and pushing
     * use as a stack with push() & pop()
     * use as a queue with push() & shift()
+    * `Array(arrayLength)` - can be useful if we know how big the array will be, better than starting empty and pushing
+    * Be careful with [`Array.prototype.fill`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/fill) - if you give it an object, each slot in the array will reference that object
     * [sort](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) an array in place with `arr.sort([compareFn])` - calling `arr.sort()` on an array of numbers may produce the right result  
     > The default sort order is ascending, built upon converting the elements into strings, then comparing their sequences of UTF-16 code units values.  
 * [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
