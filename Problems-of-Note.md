@@ -17,4 +17,6 @@ Again DP `state[i]` = length of LIS ending on i
 State depends on 2 variables - position in string1 & position in string2; `state[i][j]` can be derived from `state[i-1][j-1]`, `state[i-1][j]` & `state[i][j-1]`
 * [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/)  
 Interesting recursion problem - see also DP solution
+* [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement)  
+We know that the solution will lie in the range (k, s.length). We can binary search this space.
 
