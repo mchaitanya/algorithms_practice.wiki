@@ -5,6 +5,7 @@
 **Note**: [Number.MIN_VALUE](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/MIN_VALUE) is the number closest to 0, not the most negative number, that JavaScript can represent.
 * [Math](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math)
     * Math.min / Math.max
+* [BigInt](https://javascript.info/bigint) - special numeric type that provides support for integers of arbitrary length
 * [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
     * use as a stack with push() & pop()
     * use as a queue with push() & shift()
