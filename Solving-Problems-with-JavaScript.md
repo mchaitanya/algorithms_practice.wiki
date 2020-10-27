@@ -25,7 +25,7 @@
     * `Map.prototype.get(key)`
     * `Map.prototype.set(key, value)`
     * `Map.prototype.delete(key)`
-    * iterate over a map with `Map.prototype.keys()`, `Map.prototype.values()`, `Map.prototype.entries()`
+    * iterate over a map with `Map.prototype.keys()`, `Map.prototype.values()`, `Map.prototype.entries()` - iterates its elements in insertion order
 * [Set](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set)
     * `Set()`
     * can initialize a set with `Set(array)`;
