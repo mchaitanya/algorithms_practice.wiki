@@ -4,9 +4,12 @@
 * -Infinity/+Infinity - can be useful to initialize a min/max variable  
 **Note**: [Number.MIN_VALUE](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/MIN_VALUE) is the number closest to 0, not the most negative number, that JavaScript can represent.
 * [Math](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math)
-    * Math.min / Math.max
-    * Math.random - returns a pseudorandom number between 0 and 1
+    * `Math.min` / `Math.max`
+    * `Math.random` - returns a pseudorandom number between 0 and 1
 * [BigInt](https://javascript.info/bigint) - special numeric type that provides support for integers of arbitrary length
+* [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)
+    * `parseInt(string, [radix])` - to convert a numeric string to number
+    * `toString([radix])` - to convert a number of a string, where `2 <= radix <= 36`
 * [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
     * use as a stack with push() & pop()
     * use as a queue with push() & shift()
