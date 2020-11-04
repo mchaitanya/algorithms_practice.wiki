@@ -11,6 +11,9 @@
 * [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)
     * `parseInt(string, [radix])` - to convert a numeric string to number
     * `toString([radix])` - to convert a number of a string, where `2 <= radix <= 36`
+* [Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date)
+    * `new Date(year, monthIndex, day)` // monthIndex is zero-based
+    * `Date.prototype.getDay` // return day of the week (0-6)
 * [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
     * use as a stack with push() & pop()
     * use as a queue with push() & shift()
