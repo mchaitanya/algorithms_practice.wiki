@@ -5,6 +5,7 @@
 **Note**: [Number.MIN_VALUE](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/MIN_VALUE) is the number closest to 0, not the most negative number, that JavaScript can represent.
 * [Math](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math)
     * `Math.min` / `Math.max`
+    * `Math.abs` / `Math.sign`
     * `Math.random` - returns a pseudorandom number between 0 and 1
 * [BigInt](https://javascript.info/bigint) - special numeric type that provides support for integers of arbitrary length
 * [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)
