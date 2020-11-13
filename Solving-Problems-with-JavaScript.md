@@ -47,6 +47,17 @@
 
 ## Helpful syntax
 * There's an [exponentiation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Exponentiation) operator - a**b; don't calculate powers with loops
+* Use [optional chaining](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining). Most runtimes will support this operator.
+```
+// say, n1 & n2 are linked-list nodes
+while (n1 != null || n2 != null) {
+  let val1 = n1?.val || 0; // instead of val1 = (n1 == null ? 0 : n1.val);
+  let val2 = n2?.val || 0;
+  // ...
+  n1 = n1?.next;
+  n2 = n2?.next;
+}
+```
 * Swap values with [destructuring assignment](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) - one liner that doesn't require a temp variable
 ```
 let arr = [1, 2, 3, 4];
