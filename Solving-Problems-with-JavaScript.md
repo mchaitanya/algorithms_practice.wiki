@@ -73,3 +73,9 @@ let arr = [1, 2, 3, 4];
   }
 })(root);
 ```
+* Can use an array as an object property, see [Working with Objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects)  
+> all keys in the square bracket notation are converted to string unless they're Symbols
+```
+const seen = {};
+seen[[0,0]] = true; // to keep track of seen cells in a grid, say
+```
