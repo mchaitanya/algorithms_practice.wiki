@@ -27,6 +27,7 @@
     * `String.fromCharCode(number)` // converts UTF-16 code back to character, also note this is a 'class method'
     * `String.prototype.padStart(targetLength [, padString])` // can be useful when working with numbers as strings etc.
     * `String.prototype.localeCompare(compareString)` - useful when sorting an array of strings
+    * `regexp.test(str)` - ex: `/[0-9a-z]/.test(char)` to check if a char is alphanumeric
 * [Map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map), API reference: 
     * `Map()`
     * can initialize a map with `Map([['key1', 'value1'], ['key2', 'value2']])`
