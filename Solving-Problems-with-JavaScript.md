@@ -80,3 +80,12 @@ let arr = [1, 2, 3, 4];
 const seen = {};
 seen[[0,0]] = true; // to keep track of seen cells in a grid, say
 ```
+* Break out of nested loops with a [labeled break statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/label#Examples)
+```
+bfs:
+while (level.length > 0) {
+  for (let [r,c] of level) {
+    if (r === rt && c === ct) break bfs;
+  }
+}
+```
