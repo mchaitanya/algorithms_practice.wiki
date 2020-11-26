@@ -89,3 +89,7 @@ while (level.length > 0) {
   }
 }
 ```
+
+## Console API
+* When doing DFS on a tree, wrap each recursive call with a `console.group(node.val)` & `console.groupEnd()` to visualize the tree.
+* Use `console.table(grid)` to visualize the state of a 2-d grid.
