@@ -52,9 +52,13 @@
 ```
 // say, n1 & n2 are linked-list nodes
 while (n1 != null || n2 != null) {
-  let val1 = n1?.val ?? 100; // instead of val1 = (n1 == null ? 0 : n1.val);
-  let val2 = n2?.val ?? 100; // use the nullish coalescing operator, otherwise you might end up with the default if val is 0
+  // instead of `val1 = (n1 == null ? 100 : n1.val)`
+  // use the nullish coalescing operator, otherwise you might end up with the default if val is 0
+  let val1 = n1?.val ?? 100; 
+  let val2 = n2?.val ?? 100; 
+
   // ...
+
   n1 = n1?.next;
   n2 = n2?.next;
 }
