@@ -89,6 +89,22 @@ while (level.length > 0) {
   }
 }
 ```
+* Use a generator to traverse/scan the solution space. They're also useful in modularizing the code - decoupling how values are produced from how they are processed.
+```
+function *getPrimes() {
+  const seen = [];
+  search:
+  for (let num = 2; ; num++) {
+    for (let prime of seen) {
+      if (num % prime === 0) {
+        continue search;
+      }
+    }
+    seen.push(num);
+    yield num;
+  } 
+}
+```
 
 ## Console API
 * When doing DFS on a tree, wrap each recursive call with a `console.group(node.val)` & `console.groupEnd()` to visualize the tree.
